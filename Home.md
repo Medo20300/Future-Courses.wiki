@@ -16,8 +16,14 @@ As of now, the project is in the development phase. The core functionalities are
 Contributors
 This project is a collaborative effort led by:
 
-Medhat Mohamed Deif - Backend Development
-Amina El-Deeb - Frontend Development
+Medhat Mohamed Deif
+
+Role: Back End
+Email: [medhatconcrete@gmail.com](mailto:medhatconcrete@gmail.com)
+Bishoy Hany Halim
+
+Role: Back and Front End
+Email: [bishoyhany31@gmail.com](mailto:bishoyhany31@gmail.com)
 How to Contribute
 Contributions to the Future-Courses project are welcome! If you're interested in improving the project or have suggestions, feel free to open an issue or submit a pull request.
 
